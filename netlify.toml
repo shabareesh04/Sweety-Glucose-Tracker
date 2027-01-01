@@ -1,0 +1,38 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+  command = "npm run build"
+  publish = "client/dist"
+
+[build.environment]
+  NODE_VERSION = "24"
+
+[server]
+  region = "cmh"
+  size = "small"
+
+# Scoped SPA fallbacks so /api/* continues routing cleanly to Netlify Server
+[[redirects]]
+  from = "/login"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/register"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/dashboard"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/logbook"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/reports"
+  to = "/index.html"
+  status = 200
