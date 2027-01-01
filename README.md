@@ -353,7 +353,9 @@ cd client && npm run build
 
 ---
 
-## Screenshots
+## Screenshots & Demo Video
+
+- **Screen Recording (Demo):** [Watch on Google Drive](https://drive.google.com/file/d/1dZX940-fqkundUay39i_4LgDU1sfDpg2/view?usp=sharing)
 
 | Login Page | Registration Page |
 | --- | --- |
